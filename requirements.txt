@@ -1,0 +1,17 @@
+pandas
+numpy
+datasets
+torch
+transformers
+accelerate
+scikit-learn
+sentence-transformers
+faiss-cpu
+streamlit
+fastapi
+uvicorn
+requests
+python-dotenv
+tensorflow
+pillow
+pyarrow

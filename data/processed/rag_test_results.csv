@@ -1,0 +1,13 @@
+query,intent,confidence,advisory,source,distance
+My tomato plants have brown spots.,Other / Out-of-Scope,0.4338667392730713,suggested him to apply bavistin @ 2gm/l of water,asking about the control of black spots in leaves of tomato,0.678139
+How can I control aphids in sugarcane?,Pest Management,0.5697160959243774,suggested him to spray dimethoate @2ml/litre of water,asking about the control measure of aphid infestation in sugarcane setts,0.30059576
+What fertilizer should I use for rice?,Fertilizer & Nutrient Management,0.7833794355392456,"recommended him to apply 15 kg urea, 25 kg ssp and 5 kg mop per bigha of land.",asking about the fertilizer requirement in rice.,0.3152821
+When should I sow wheat?,Cultivation & Agronomy,0.25481975078582764,suggest him that it can be sown in rabi season,asking about the time of sowing of wheat,0.3600831
+Which tomato variety gives good yield?,Seeds & Varieties,0.6290296316146851,"advice to go for tomato variety like arka aabha, panjab suhara etc",want to know regarding variety of tomato,0.41866934
+How can I apply for PM Kisan?,Government Schemes & Finance,0.7879412174224854,à¤ªà¥à¤°à¤§à¤¾à¤¨à¤?¤à¤¤à¥à¤°à? à¤à¤¿à¤¸à¤¾à¤?à¤¸à¤®à¥à¤®à¤¾à¤¨ à¤¨à¤¿à¤§à¤¿ à¤?¥à¤à¤¨à¤?à¤à¤¾ à¤à¤¨à¤²à¤¾à¤à¤¨ à¤à¤µà¥à¤¦à¤?à¤à¤°à¤¨à¥ à¤à¥ à¤²à¤¿à¤?à¤à¤ª à¤ªà?à¤à¤® à¤à¤¿à¤¸à¤¾à¤?à¤ªà¥à¤°à¥à¤à¤² à¤ªà¤° à¤¨à¥à¤?¥ à¤«à¤¾à¤°à¥à¤?¤° à¤°à¤à¤¿à¤¸à¥à¤à¥à¤°à¥à¤¶à¤?à¤ªà¤° à¤à¥à¤²à¤¿à¤?à¤à¤°à¤à¥ à¤à¤ªà¤¨à¤¾ à¤à¤µà¥à¤¦à¤?à¤à¤° à¤¸à¤à¤¤à¥ à¤¹à¥à¤?asking about some ongoing schemes,tell me about how to apply pm kisan registration  ,0.2330985
+How should I store harvested potatoes?,Seeds & Varieties,0.25949451327323914,"treat the seed with 30 gram of boric acid powder in 1 liter of water for 30 minutes. after that dry the seed in shade in a single layer  and then treat the potatos again with any one fungicide like captan/captaf/ carboxin 4 gram per kg of seed. and then strore in banboo tray or basket  in a cool, dry place air circulated area. also provide dry neem leaves and black pepper powder in the trays/basket. 
+
+for consumption purpose do not use the chemicals like boric acid and fungicide. only use dry neem leaves and mix  blackpeeper powder on the potatos for storage.   
+","asking about storage of potatos for seed purpose. 
+",0.550853
+How can I improve my farm?,Government Schemes & Finance,0.19938549399375916,"Diversifying products (e.g., dried mango, mango puree), adopting efficient farming practices, and exploring value-added processing can enhance the profitability of mango cultivation.",How can I improve the profitability of my mango farm?,0.7950829

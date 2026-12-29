@@ -1,0 +1,22 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+venv311/
+models/venv311/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Local database
+data/farmer_advisory.db
+
+# Generated model checkpoints
+models/nlp/distilbert_results/
+models/nlp/farmer-intent-distilbert/

@@ -1,0 +1,11 @@
+query,intent,crop,language
+"My tomato leaves have black spots",disease,Tomato,English
+"My tomato plant leaves are turning yellow",disease,Tomato,English
+"What fertilizer should I use for paddy",fertilizer,Paddy,English
+"Which fertilizer is good for maize",fertilizer,Maize,English
+"How often should I water my tomato plants",irrigation,Tomato,English
+"How much water does paddy need",irrigation,Paddy,English
+"How can I control aphids on chilli",pest,Chilli,English
+"There are insects on my chilli plants",pest,Chilli,English
+"Which crop is suitable for this soil",crop_recommendation,Unknown,English
+"When should I harvest tomatoes",general_crop_advice,Tomato,English
