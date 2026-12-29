@@ -419,8 +419,6 @@ st.markdown(
         background: #fff;
     }
 
-    /* FIX: Textarea placeholder visibility */
-
     [data-testid="stTextArea"] textarea::placeholder {
         color: #718078 !important;
         opacity: 1 !important;
@@ -540,8 +538,6 @@ st.markdown(
         fill: #275c3e !important;
         color: #275c3e !important;
     }
-
-    /* FIX: Custom leaf-analysis success banner */
 
     .leaf-analysis-ready {
         padding: 1rem 1.2rem;
@@ -967,8 +963,14 @@ if input_mode == "💬 Ask a question":
                     )
 
                     result = generate_text_advisory(query.strip())
-                    st.success(
-                        "Your personalized response is ready."
+
+                    # FIX: Custom success banner with consistent styling
+
+                    st.markdown(
+                        '<div class="leaf-analysis-ready">'
+                        'Your personalized response is ready.'
+                        '</div>',
+                        unsafe_allow_html=True
                     )
 
                     st.subheader("🌱 Your agricultural guidance")
@@ -1075,10 +1077,6 @@ elif input_mode == "🩺 Check a leaf":
             height=90,
         )
 
-        # --------------------------------------------------------
-        # Analysis button
-        # --------------------------------------------------------
-
         if st.button(
             "Analyze this leaf  →",
             type="primary",
@@ -1099,8 +1097,6 @@ elif input_mode == "🩺 Check a leaf":
                             "leaf_observations", ""
                         ),
                     )
-
-                # FIX: Readable custom success banner
 
                 st.markdown(
                     '<div class="leaf-analysis-ready">'
