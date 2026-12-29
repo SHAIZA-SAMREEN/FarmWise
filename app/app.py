@@ -1,3 +1,4 @@
+
 import html
 import sys
 from pathlib import Path
@@ -418,6 +419,13 @@ st.markdown(
         background: #fff;
     }
 
+    /* FIX: Textarea placeholder visibility */
+
+    [data-testid="stTextArea"] textarea::placeholder {
+        color: #718078 !important;
+        opacity: 1 !important;
+    }
+
     [data-testid="stWidgetLabel"] *,
     [data-testid="stFileUploader"] label *,
     [data-testid="stRadio"] label * {
@@ -531,6 +539,24 @@ st.markdown(
     div[data-testid="stAlert"] svg {
         fill: #275c3e !important;
         color: #275c3e !important;
+    }
+
+    /* FIX: Custom leaf-analysis success banner */
+
+    .leaf-analysis-ready {
+        padding: 1rem 1.2rem;
+        margin: 1rem 0;
+        border: 1px solid #b9d8bd;
+        border-radius: 14px;
+        background: #eaf4e9 !important;
+        color: #173f32 !important;
+        font-weight: 600;
+        line-height: 1.6;
+    }
+
+    .leaf-analysis-ready * {
+        color: #173f32 !important;
+        opacity: 1 !important;
     }
 
     .result-card {
@@ -843,6 +869,7 @@ st.markdown(
     unsafe_allow_html=True
 )
 
+
 # ============================================================
 # INPUT MODE
 # ============================================================
@@ -1073,9 +1100,14 @@ elif input_mode == "🩺 Check a leaf":
                         ),
                     )
 
-                st.success(
-                    "Image analysis is ready. Treat it as a first check, "
-                    "not a confirmed diagnosis."
+                # FIX: Readable custom success banner
+
+                st.markdown(
+                    '<div class="leaf-analysis-ready">'
+                    'Image analysis is ready. Treat it as a first check, '
+                    'not a confirmed diagnosis.'
+                    '</div>',
+                    unsafe_allow_html=True
                 )
 
                 plant_col, disease_col, confidence_col = st.columns(3)
@@ -1193,6 +1225,10 @@ elif input_mode == "🩺 Check a leaf":
 
                 st.error(f"The image could not be analyzed: {e}")
 
+
+# ============================================================
+# HOW IT WORKS
+# ============================================================
 
 st.markdown(
     """
